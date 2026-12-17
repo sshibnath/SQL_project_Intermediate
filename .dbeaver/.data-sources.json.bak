@@ -1,0 +1,69 @@
+{
+	"folders": {},
+	"connections": {
+		"postgres-jdbc-1a26df36c4a-2e226e43cbf43bc0": {
+			"provider": "postgresql",
+			"driver": "postgres-jdbc",
+			"name": "contoso_100k",
+			"save-password": true,
+			"configuration": {
+				"host": "localhost",
+				"port": "5432",
+				"database": "contoso_100k",
+				"url": "jdbc:postgresql://localhost:5432/contoso_100k",
+				"configurationType": "MANUAL",
+				"home": "postgresql-x64-19",
+				"type": "dev",
+				"provider-properties": {
+					"@dbeaver-show-non-default-db@": "false"
+				},
+				"auth-model": "native"
+			},
+			"custom-properties": {
+				"SQLEditor.setSelectionToStatisticsTab": "false",
+				"script.sql.delimiter.blank": "ONLY_SEPARATOR",
+				"sql.format.break.before.close.bracket": "true",
+				"sql.format.keywordCase": "UPPER"
+			}
+		},
+		"postgres-jdbc-1a272ed4958-79ba230a060fb6f0": {
+			"provider": "postgresql",
+			"driver": "postgres-jdbc",
+			"name": "PostgreSQL@localhost",
+			"save-password": true,
+			"configuration": {
+				"host": "localhost",
+				"port": "5432",
+				"database": "postgres",
+				"url": "jdbc:postgresql://localhost:5432/postgres",
+				"configurationType": "MANUAL",
+				"home": "postgresql-x64-19",
+				"type": "dev",
+				"provider-properties": {
+					"@dbeaver-show-non-default-db@": "false"
+				},
+				"auth-model": "native"
+			}
+		}
+	},
+	"connection-types": {
+		"dev": {
+			"name": "Development",
+			"color": "255,255,255",
+			"colorDark": "255,255,255",
+			"description": "Regular development database",
+			"auto-commit": true,
+			"confirm-execute": false,
+			"confirm-data-change": false,
+			"smart-commit": false,
+			"smart-commit-recover": true,
+			"auto-close-transactions": true,
+			"close-transactions-period": 1800,
+			"auto-close-connections": true,
+			"close-connections-period": 14400,
+			"security": {
+				"permission-restrictions": []
+			}
+		}
+	}
+}
